@@ -1,0 +1,20 @@
+:root{
+    --bg:#f5f7fb;
+    --panel:#fff;
+    --accent:#8b5cf6;
+  }
+  *{box-sizing:border-box}
+  body,html,#root{height:100%;margin:0;font-family:Inter, sans-serif;background:var(--bg)}
+  .app{
+    display:flex;height:100vh;
+  }
+  .sidebar{
+    width:260px;background:var(--panel);padding:12px;border-right:1px solid #eee;overflow:auto;
+  }
+  .editor{
+    flex:1;display:flex;flex-direction:column;
+  }
+  .header{padding:12px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+  .canvasWrap{flex:1;position:relative}
+  .toolbar{display:flex;gap:8px}
+  
