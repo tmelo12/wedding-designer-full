@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wedding Designer - Protótipo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Wedding Designer — Protótipo 3D</h1>
+    <div class="controls">
+      <button id="btnSaveLocal">Salvar (local)</button>
+      <button id="btnLoadLocal">Carregar (local)</button>
+      <button id="btnExportJSON">Exportar .json</button>
+      <input type="file" id="fileLoad" style="display:none" accept=".json"/>
+      <button id="btnImportJSON">Importar .json</button>
+      <button id="btnExportPNG">Exportar imagem (PNG)</button>
+      <button id="btnClear">Limpar cena</button>
+    </div>
+  </header>
+
+  <main>
+    <aside id="palette">
+      <h2>Paleta</h2>
+      <div class="palette-item" draggable="true" data-type="table">Mesa</div>
+      <div class="palette-item" draggable="true" data-type="chair">Cadeira</div>
+      <div class="palette-item" draggable="true" data-type="flower">Flor</div>
+      <div class="palette-item" draggable="true" data-type="carpet">Tapete</div>
+      <div class="palette-item" draggable="true" data-type="altar">Altar</div>
+      <p class="hint">Arraste um item e solte sobre a área 3D para posicionar.</p>
+      <hr/>
+      <p><strong>Atalhos</strong>: clique para selecionar. Segure e arraste objeto na cena para mover. Delete para remover.</p>
+    </aside>
+
+    <section id="viewer">
+      <canvas id="c"></canvas>
+      <div id="ui-info">Clique/arraste para posicionar. Shift + clique para rotacionar.</div>
+    </section>
+  </main>
+
+  <footer>
+    Protótipo — Three.js — Salve/exporte projetos. Desenvolvido como exemplo.
+  </footer>
+
+  <script type="module" src="app.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.164.1/build/three.module.js"
+      }
+    }
+    </script>
+</body>
+</html>
